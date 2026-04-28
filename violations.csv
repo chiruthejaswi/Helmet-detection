@@ -1,0 +1,6 @@
+Image,Class,Confidence,X,Y,Width,Height
+10.jpeg,Without Helmet,0.81,75,44,35,48
+10.jpeg,Without Helmet,0.45,231,39,25,26
+2.jpeg,Without Helmet,0.72,164,30,25,34
+5.jpeg,Without Helmet,0.72,260,27,17,18
+5.jpeg,Without Helmet,0.63,32,21,27,38
